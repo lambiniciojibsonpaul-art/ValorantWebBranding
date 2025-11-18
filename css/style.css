@@ -1,0 +1,11 @@
+.page1{
+    background-image: url("page/page1.png");
+    height: 100vh;
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.content{
+    color: white;
+}
